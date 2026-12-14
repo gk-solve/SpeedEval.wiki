@@ -1,6 +1,6 @@
-# VoiceBots_Demo
+## VoiceBots_Demo
 
-The Fisher-Yates algorithm introduced and assessed through the SpeedEval repository was used in the following iOS app, in order to generate quizzes after each lesson.
+The Fisher-Yates algorithm introduced and assessed through the SpeedEval repository was used in the following educational iOS app, in order to generate quizzes after each lesson.
 
 [![Review the app preview on Youtube](https://img.youtube.com/vi/dueZBtpgeEg/hqdefault.jpg)](https://www.youtube.com/watch?v=dueZBtpgeEg)
 
